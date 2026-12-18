@@ -6,7 +6,7 @@
 %define devname %mklibname nvme -d 
 
 Name:		libnvme
-Version:	1.16.2
+Version:	1.17
 Release:	1
 Summary:	Native NVMe device management library
 Group:		System/Kernel and hardware
